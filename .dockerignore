@@ -1,0 +1,5 @@
+**
+!Dockerfile
+!requirements.txt
+!key_value_store/
+!key_value_store/*.py
